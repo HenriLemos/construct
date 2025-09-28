@@ -1,0 +1,13 @@
+class CounterModel {
+  CounterModel({this.value = 0});
+
+  int value;
+
+  void increment() {
+    value++;
+  }
+
+  void reset() {
+    value = 0;
+  }
+}
